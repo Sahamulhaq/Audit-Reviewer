@@ -1,0 +1,7 @@
+streamlit
+pdfplumber
+python-docx
+pdf2image
+pytesseract
+pandas
+sentence-transformers
